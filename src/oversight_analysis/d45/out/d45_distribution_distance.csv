@@ -1,0 +1,13 @@
+set,subset,metric,value,ci_lo,ci_hi
+main_test,auto,KL,0.0020,0.0011,0.0032
+main_test,auto,TV,0.0235,0.0174,0.0301
+main_test,auto,JS,0.0224,0.0169,0.0286
+main_test,held_correct,KL,0.2386,0.1427,0.3857
+main_test,held_correct,TV,0.2809,0.2084,0.3707
+main_test,held_correct,JS,0.2382,0.1847,0.3065
+d41_holdout,auto,KL,0.0028,0.0019,0.0039
+d41_holdout,auto,TV,0.0272,0.0223,0.0326
+d41_holdout,auto,JS,0.0265,0.0219,0.0318
+d41_holdout,held_correct,KL,0.2812,0.2005,0.3869
+d41_holdout,held_correct,TV,0.3220,0.2671,0.3798
+d41_holdout,held_correct,JS,0.2537,0.2156,0.2990
