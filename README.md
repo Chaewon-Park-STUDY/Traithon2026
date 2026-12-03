@@ -33,13 +33,13 @@
 
 ## 참고 자료
 - BaseKit 샘플, 제1회 TRAITHON 참가팀 사례·결과집 등 원본은 대회 측 Google Drive 링크로 제공됨 (팀 내 공유, 대용량 파일은 레포에 직접 올리지 않음)
-- `docs/` 폴더에는 팀이 직접 작성한 BaseKit 문서와 회의록만 정리
+-  BaseKit 문서는 대회 규정에 따라 공개 레포에 올리지 않고 로컬에서 관리합니다 (제출 시 별도 제출)
 
 ## 폴더 구조 (예시)
 ```
 .
 ├── README.md
-├── docs/                # BaseKit(BK01~07) 작성본, 회의록
+├── docs/                # 회의록 등 (BaseKit 원문은 비공개, 로컬 관리)
 ├── progress/            # 교육 진도 체크 등
 │   └── traithon-progress-tracker.md
 ├── notebooks/           # 데이터 탐색, 실험 노트북

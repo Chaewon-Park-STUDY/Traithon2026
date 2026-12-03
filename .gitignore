@@ -38,3 +38,12 @@ config/secrets.yaml
 
 # ?€???œê³µ ?ë£Œ (?¸ë? ë°˜ì¶œ ê¸ˆì? ?€ë¹?
 basekit/private/
+
+# local only (do not publish)
+*BaseKit*.docx
+BK0*.md
+*BaseKit_Part*.md
+11_15 gpu/
+11_16 gpu/
+a_search.txt
+ax_ft_scores.laptop_backup.csv
